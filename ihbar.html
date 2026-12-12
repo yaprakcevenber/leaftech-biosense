@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Suçluyu Bildir | BioSense Ağı</title>
+    <link rel="stylesheet" href="stil.css">
+</head>
+<body>
+
+    <nav>
+        <a href="index.html">Ana Sayfa (Vaka Özeti)</a>
+        <a href="supheliler.html">Şüpheliler ve Loglar</a>
+        <a href="ihbar.html">Suçluyu Bildir</a>
+    </nav>
+<a href="iletisim.html">Bilgi & İletişim</a>
+
+
+    <div class="kapsayici">
+        <h1>Siber Suç İhbar Formu</h1>
+        <p>Elde ettiğiniz dijital kanıtlara göre algoritmayı kimin çaldığını yönetime bildirin.</p>
+
+        <!-- Ödevdeki zorunlu form alanı -->
+        <form action="#" method="post">
+ <label>Ajan / Dedektif Adınız:</label>
+            <input type="text" name="dedektif_adi" placeholder="Adınızı ve Soyadınızı girin" required>
+
+            <label>E-posta Adresiniz:</label>
+            <input type="email" name="eposta" placeholder="ornek@leaftech.com" required>
+
+            <label>Baş Şüpheliniz Kim?</label>
+            <select name="supheli">
+                <option value="elif">Dr.Zeliş Türkmen</option>
+                <option value="kerem">Halil İbrahim Bilmiş</option>
+                <option value="selin">Leylaana Kaya</option>
+            </select>
+
+            <label>Tespit Ettiğiniz Kanıt ve Açıklamanız:</label>
+            <textarea name="kanit" rows="4" placeholder="Neden bu kişiden şüphelendiğinizi yazın..."></textarea>
+
+            <button type="submit">Raporu Şifrele ve Gönder</button>
+        </form>
+    </div>
+
+</body>
+</html>
